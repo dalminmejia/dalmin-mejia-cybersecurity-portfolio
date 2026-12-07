@@ -58,5 +58,7 @@ Me encuentro interesado en oportunidades de pasantía y posiciones de nivel inic
 
 ## Contacto
 
+- **Correo:** dalminhernandez38@gmail.com
+- **Telefono:** 829-250-7629
 - **GitHub:** [@dalminmejia](https://github.com/dalminmejia)
 - **Ubicación:** República Dominicana
