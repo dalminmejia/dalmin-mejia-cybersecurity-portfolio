@@ -29,7 +29,7 @@ Práctica académica.
 
 ## Video demostrativo
 
-[Ver práctica en YouTube](https://youtu.be/7DVhsPc---g)
+[Ver práctica en YouTube](https://youtu.be/YJbUG-P0vb4?si=xonJcLjh_r2vjJUF)
 
 ## Consideraciones de seguridad
 
